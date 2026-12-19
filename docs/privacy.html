@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隐私政策 · Neko音乐 (Privacy Policy)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1c1e26;
+      --muted: #646b7a;
+      --accent: #3b82f6;
+      --border: rgba(0, 0, 0, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1218;
+        --card: #181d27;
+        --text: #eef2f8;
+        --muted: #98a2b3;
+        --accent: #60a5fa;
+        --border: rgba(255, 255, 255, 0.10);
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 36px 20px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0 0 8px; font-size: 26px; }
+    h2 { font-size: 18px; margin-top: 24px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
+    ul { padding-left: 20px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p><a href="./index.html">← 返回首页 / Home</a></p>
+    <div class="card">
+      <h1>隐私政策 / Privacy Policy</h1>
+      <div class="meta">更新日期：2026-12-19 · 开发者：千夏 (Chiho) · 联系邮箱：<a href="mailto:i@kiho.cc">i@kiho.cc</a></div>
+
+      <h2>1. 应用性质与零追踪承诺</h2>
+      <p>Neko音乐（NekoMusic for iOS）是一款本地优先（Local-First）的音乐播放器，同时支持连接用户自行部署的兼容自建音乐服务器（BYOS）。本应用不接入任何第三方广告 SDK、行为统计 SDK、崩溃追踪 SDK 或跨应用广告标识符（IDFA），不会出售、出租或向第三方共享你的个人数据。</p>
+
+      <h2>2. 仅保存在本机的数据</h2>
+      <ul>
+        <li><strong>账户认证凭证（Token）</strong>：加密保存在 iOS 系统 Keychain 中，退出登录或清除服务器时立即删除。</li>
+        <li><strong>播放与偏好配置</strong>：服务器地址、外观主题、歌词样式、播放队列、最近播放、本地收藏与屏蔽用户列表保存在设备本地及私有 App Group（仅用于桌面小组件同步当前播放状态）。</li>
+        <li><strong>本地音乐与缓存</strong>：用户导入的本地音频、同名 .lrc 歌词、自定义背景图片、封面缓存与离线音频缓存保存在应用私有沙盒中，可随时在「设置 → 空间管理」中一键清空。</li>
+      </ul>
+
+      <h2>3. 系统权限使用说明（全部按需申请）</h2>
+      <ul>
+        <li><strong>麦克风（可选）</strong>：仅在主动使用「听歌识曲」时临时录制最长约 20 秒音频用于识别，识别完成后立即丢弃，不保存录音文件。</li>
+        <li><strong>相机（可选）</strong>：仅在主动使用「扫码登录」为桌面端授权时识别二维码，不保存任何照片或视频。</li>
+        <li><strong>照片图库（可选）</strong>：通过系统原生 PhotosPicker 仅读取你选中的单张图片作为页面背景，不申请全量相册权限。</li>
+        <li><strong>本地文件（可选）</strong>：仅在你主动导入音频或 .lrc 歌词时访问所选文件。</li>
+        <li><strong>通知（可选）</strong>：仅在你连接服务器并主动开启后，用于接收站内消息提醒。</li>
+      </ul>
+
+      <h2>4. 自建服务器通信说明</h2>
+      <p>在纯本地模式下，本应用不发起任何内容相关的网络请求。当你主动连接在线服务器后，本应用仅与你输入的服务器地址直接通信，该服务器的数据处理与隐私政策由对应服务器管理员负责。</p>
+
+      <h2>5. 数据删除与联系我们</h2>
+      <p>你可随时通过退出登录、清理空间缓存、移除本地音频或卸载本应用彻底删除本机全部数据。如有任何隐私问题，请联系：<a href="mailto:i@kiho.cc">i@kiho.cc</a>。</p>
+
+      <hr style="border:none;border-top:1px solid var(--border);margin:28px 0;" />
+
+      <h2>English Summary</h2>
+      <p>NekoMusic for iOS is a Local-First music player and BYOS (Bring Your Own Server) client developed by Chiho. The app includes zero advertising, analytics, or tracking SDKs. Tokens are stored securely in the iOS Keychain; preferences, local music, and caches stay on-device in private app storage. Optional permissions (Microphone, Camera, PhotosPicker, Files, Notifications) are requested only when you invoke the corresponding feature. For privacy inquiries, contact <a href="mailto:i@kiho.cc">i@kiho.cc</a>.</p>
+    </div>
+  </div>
+</body>
+</html>

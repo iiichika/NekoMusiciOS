@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neko音乐 (NekoMusic for iOS)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #1c1e26;
+      --muted: #646b7a;
+      --accent: #3b82f6;
+      --border: rgba(0, 0, 0, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1218;
+        --card: #181d27;
+        --text: #eef2f8;
+        --muted: #98a2b3;
+        --accent: #60a5fa;
+        --border: rgba(255, 255, 255, 0.10);
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .subtitle { color: var(--muted); margin: 0 0 18px; font-size: 15px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .btn.secondary {
+      background: transparent;
+      color: var(--accent);
+      border: 1px solid var(--border);
+    }
+    footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 28px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Neko音乐 · NekoMusic for iOS</h1>
+      <p class="subtitle">纯原生 SwiftUI 本地优先音乐播放器 &amp; 自建服务器（BYOS）客户端</p>
+      <p>支持离线导入本机音频与 LRC 歌词播放，亦支持连接你自行部署的兼容音乐服务器。零广告、零第三方统计 SDK、无应用内购买。</p>
+      <div class="links">
+        <a class="btn" href="./privacy.html">隐私政策 / Privacy Policy</a>
+        <a class="btn secondary" href="./eula.html">用户协议 / EULA</a>
+      </div>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0;font-size:18px;">开发者与技术支持 / Support</h2>
+      <p style="margin:6px 0;">开发者 / Developer：<strong>千夏 (Chiho)</strong></p>
+      <p style="margin:6px 0;">反馈邮箱 / Email：<a href="mailto:i@kiho.cc">i@kiho.cc</a></p>
+    </div>
+    <footer>© 2026 千夏 (Chiho) · NekoMusic for iOS</footer>
+  </div>
+</body>
+</html>
