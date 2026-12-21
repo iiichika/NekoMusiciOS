@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>隐私政策 - Neko歌姬计划 (Neko Music for iOS)</title>
-  <meta name="description" content="了解 Neko歌姬计划（Neko Music for iOS）如何收集、使用、保存和保护用户信息。" />
+  <title>隐私政策 / Privacy Policy / プライバシーポリシー - Neko歌姬计划</title>
+  <meta name="description" content="了解 Fantasy Network「梦幻网络」开发的 Neko歌姬计划（Neko Music for iOS）如何收集、使用、保存和保护用户信息。" />
   <style>
     :root {
       color-scheme: light dark;
@@ -14,6 +14,7 @@
       --muted: #51686e;
       --accent: #186d7d;
       --border: #dbe8ea;
+      --pill: rgba(24, 109, 125, 0.10);
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -23,35 +24,47 @@
         --muted: #93a7b1;
         --accent: #58b8e8;
         --border: rgba(255, 255, 255, 0.11);
+        --pill: rgba(88, 184, 232, 0.14);
       }
     }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.75;
-      padding: 28px 18px 48px;
+      padding: 28px 18px 56px;
     }
     .container { max-width: 52rem; margin: 0 auto; }
-    nav { margin-bottom: 16px; font-size: 0.92rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 18px; font-size: 0.92rem; }
     nav a, a { color: var(--accent); text-decoration: none; }
     nav a:hover, a:hover { text-decoration: underline; }
-    h1 { font-size: 1.8rem; margin: 0.25rem 0 0.4rem; }
-    .lede { color: var(--muted); font-size: 1rem; margin: 0 0 1.25rem; }
+    .lang-bar { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 22px; }
+    .lang-pill {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--pill);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    h1 { font-size: 1.75rem; margin: 0.2rem 0 0.35rem; }
+    .lede { color: var(--muted); font-size: 0.95rem; margin: 0; }
+    .lang-heading { font-size: 1.4rem; margin: 2.2rem 0 0.8rem; padding-bottom: 0.35rem; border-bottom: 1px solid var(--border); }
     section {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 1.1rem 1.3rem;
-      margin: 1rem 0;
+      margin: 0.9rem 0;
     }
-    h2 { font-size: 1.15rem; margin: 0 0 0.6rem; }
-    h3 { font-size: 0.98rem; margin: 0.9rem 0 0.35rem; }
-    ul { padding-left: 1.25rem; margin: 0.4rem 0; }
-    li { margin: 0.32rem 0; }
+    h2 { font-size: 1.12rem; margin: 0 0 0.55rem; }
+    h3 { font-size: 0.98rem; margin: 0.85rem 0 0.3rem; }
+    ul { padding-left: 1.25rem; margin: 0.35rem 0; }
+    li { margin: 0.3rem 0; }
     footer {
-      margin-top: 2rem;
+      margin-top: 2.4rem;
       padding-top: 1rem;
       border-top: 1px solid var(--border);
       color: var(--muted);
@@ -62,28 +75,37 @@
 <body>
   <div class="container">
     <nav>
-      <a href="./index.html">← 首页 Home</a> ·
+      <a href="./index.html">← 首页 Home</a>
+      <span>·</span>
       <a href="./eula.html">用户协议 EULA</a>
     </nav>
 
-    <h1>隐私政策</h1>
-    <p class="lede">我们如何收集、使用、保存与保护你的信息 · 更新日期：2026-12-21 · 开发者：千夏 (Chiho)</p>
+    <h1>隐私政策 · Privacy Policy · プライバシーポリシー</h1>
+    <p class="lede">更新日期 / Updated：2026-12-21 · 开发者 / Developer：Fantasy Network「梦幻网络」 · <a href="mailto:support@nekocore.cn">support@nekocore.cn</a></p>
+
+    <div class="lang-bar">
+      <a class="lang-pill" href="#zh">简体中文</a>
+      <a class="lang-pill" href="#en">English</a>
+      <a class="lang-pill" href="#ja">日本語</a>
+    </div>
+
+    <!-- 简体中文 -->
+    <div id="zh" class="lang-heading">简体中文</div>
 
     <section>
-      <h2>总则</h2>
-      <p>本隐私政策适用于由千夏 (Chiho) 开发的闭源原生 Apple 客户端 <strong>Neko歌姬计划（Neko Music for iOS / iPadOS / watchOS）</strong>。</p>
-      <p>本应用是一款支持纯本地离线播放与自建音乐服务器（BYOS）的双功能音乐播放器，本身不内置任何曲库，无应用内购买，也不接入任何第三方广告、统计或追踪 SDK。</p>
+      <h2>一、总则</h2>
+      <p>本隐私政策适用于由 <strong>Fantasy Network「梦幻网络」</strong> 开发的闭源原生 Apple 客户端 <strong>Neko歌姬计划（Neko Music for iOS / iPadOS / watchOS）</strong>。</p>
+      <p>本应用是一款支持纯本地离线播放与自建音乐服务器（BYOS）的双功能音乐播放器，本身不内置任何曲库，无应用内购买，也不接入任何第三方广告、行为统计或追踪 SDK。</p>
     </section>
 
     <section>
-      <h2>我们收集与处理的信息</h2>
+      <h2>二、我们收集与处理的信息</h2>
       <h3>1. 仅保存在本机的数据（不回传开发者）</h3>
       <ul>
         <li><strong>登录凭证（Token）</strong>：采用 iOS 系统 Keychain 加密保存，退出登录或清除服务器配置时立即删除。</li>
-        <li><strong>播放与偏好设置</strong>：服务器地址、外观主题、歌词样式、播放队列、最近播放、本地收藏与屏蔽用户列表保存在设备本地及私有 App Group（仅用于桌面小组件同步当前播放状态）。</li>
-        <li><strong>本地音乐与私有缓存</strong>：你主动导入的音频与 .lrc 歌词、自定义背景图片、封面缓存与离线音频缓存保存在应用私有沙盒中，可随时在「设置 → 空间管理」中一键清空。</li>
+        <li><strong>播放与界面偏好</strong>：服务器地址、外观主题、歌词排版、播放队列、最近播放、本地收藏与屏蔽用户列表保存在本机存储及私有 App Group（仅用于桌面小组件同步播放状态）。</li>
+        <li><strong>本地音乐与私有缓存</strong>：你主动导入的音频与 .lrc 歌词、自定义背景图片、封面缓存与离线音频缓存保存在应用私有沙盒内，可随时在「设置 → 空间管理」一键清空。</li>
       </ul>
-
       <h3>2. 连接在线服务器时的必要通信数据</h3>
       <p>在纯本地模式下，本应用不发起任何内容相关的网络请求。当你主动连接自建服务器（或演示服务器）后，仅在实现对应功能时向你配置的服务器传输以下必要数据，绝不用于跨应用追踪或广告：</p>
       <ul>
@@ -91,49 +113,146 @@
         <li><strong>用户内容</strong>：你主动创建/编辑的歌单与发表的评论内容。</li>
         <li><strong>音频数据（听歌识曲）</strong>：仅在你主动点击「听歌识曲」时临时录制最长约 20 秒环境音频用于匹配，识别完成后立即丢弃，不保存录音文件。</li>
       </ul>
-
       <h3>3. 系统权限说明（全部按需申请）</h3>
       <ul>
         <li><strong>麦克风（可选）</strong>：仅用于「听歌识曲」临时录音匹配。</li>
         <li><strong>相机（可选）</strong>：仅用于扫描桌面端/网页端登录授权二维码，不保存照片或视频。</li>
-        <li><strong>照片图库（可选）</strong>：使用系统原生 PhotosPicker 仅读取你选中的单张背景图片，不申请全量相册权限。</li>
+        <li><strong>照片图库（可选）</strong>：通过系统原生 PhotosPicker 仅读取你选中的单张背景图片，不申请全量相册权限。</li>
         <li><strong>本地文件（可选）</strong>：仅在你主动导入本地音频或 .lrc 歌词时访问所选文件。</li>
         <li><strong>通知（可选）</strong>：仅在连服并主动开启后接收站内消息提醒。</li>
       </ul>
     </section>
 
     <section>
-      <h2>信息的使用与保护</h2>
+      <h2>三、信息的使用与保护</h2>
       <ul>
-        <li>仅用于提供、维护与改进音乐播放及同步服务。</li>
-        <li>绝不向第三方出售、出租或共享个人信息，零广告、零统计、零 IDFA 追踪。</li>
-        <li>采取 iOS Keychain 加密、HTTPS 传输（ATS）及应用私有沙盒隔离等措施保护数据安全。</li>
-        <li>你所连接自建服务器侧的数据存储与隐私安全实践由对应服务器管理员负责。</li>
+        <li>收集或传输的信息仅用于提供、维护与改进音乐播放及同步服务。</li>
+        <li>绝不向第三方出售、出租或共享你的个人信息，零广告 SDK、零统计 SDK、零 IDFA 追踪。</li>
+        <li>采用系统 Keychain 加密、HTTPS 安全传输（ATS）及应用私有沙盒隔离等措施保护数据安全。</li>
+        <li>你所连接自建服务器侧的数据存储、访问日志与隐私安全实践由对应服务器管理员负责。</li>
       </ul>
     </section>
 
     <section>
-      <h2>你的权利</h2>
+      <h2>四、你的权利</h2>
       <ul>
         <li>可随时在应用内查看账号资料、管理屏蔽用户列表与本地曲库。</li>
-        <li>可随时退出登录、在「设置 → 空间管理」清空缓存、移除本地音频或卸载本应用彻底清除本机数据；如需删除演示服务器上的账号及相关数据，可联系我们处理。</li>
-        <li>可通过 <a href="mailto:i@kiho.cc">i@kiho.cc</a> 联系开发者千夏 (Chiho) 行使查询、更正、删除或投诉权利。</li>
+        <li>可随时退出登录、在「设置 → 空间管理」清空缓存、移除本地音频或卸载本应用清除全部本机数据；如需删除演示服务器上的账号及相关数据，可联系我们处理。</li>
+        <li>在评论区可随时举报违规内容（立即本地隐藏）或屏蔽任意用户。</li>
+        <li>可通过 <a href="mailto:support@nekocore.cn">support@nekocore.cn</a> 联系 Fantasy Network「梦幻网络」行使查询、更正、删除或投诉权利。</li>
+      </ul>
+    </section>
+
+    <!-- English -->
+    <div id="en" class="lang-heading">English</div>
+
+    <section>
+      <h2>1. General</h2>
+      <p>This Privacy Policy applies to <strong>Neko Music (for iOS / iPadOS / watchOS)</strong>, a closed-source native Apple client developed by <strong>Fantasy Network「梦幻网络」</strong>.</p>
+      <p>Neko Music is a dual-mode music player supporting both offline local playback and user-configured self-hosted music servers (BYOS). The app bundles no music catalog, includes no in-app purchases, and integrates zero third-party advertising, analytics, or tracking SDKs.</p>
+    </section>
+
+    <section>
+      <h2>2. Information We Collect and Process</h2>
+      <h3>1. Data Stored Only on Your Device (Never Sent to the Developer)</h3>
+      <ul>
+        <li><strong>Authentication Tokens</strong>: Encrypted in iOS Keychain and deleted immediately upon sign-out or server removal.</li>
+        <li><strong>Playback &amp; UI Preferences</strong>: Server URL, theme style, lyric layout, playback queue, recent history, local favorites, and blocked users list are stored locally and in a private App Group (solely for Home Screen Widget playback sync).</li>
+        <li><strong>Local Audio &amp; Private Caches</strong>: User-imported audio files and .lrc lyrics, custom background photos, artwork caches, and offline audio caches remain inside the app's private sandbox and can be cleared anytime under Settings → Storage Management.</li>
+      </ul>
+      <h3>2. Necessary Data Transmitted When Connected to an Online Server</h3>
+      <p>In Local Mode, no content-related network requests are made. When you connect to a self-hosted server (or demo server), only data needed for the requested feature is sent to the server URL you entered, never for cross-app tracking or ads:</p>
+      <ul>
+        <li><strong>Account Information &amp; Identifiers</strong>: Username, email address, and user ID for authentication, profile display, and syncing playlists/favorites.</li>
+        <li><strong>User Content</strong>: Playlists you create/edit and comments you post.</li>
+        <li><strong>Audio Data (Music Recognition)</strong>: When you initiate Music Recognition, a temporary ambient audio clip (up to ~20 seconds) is captured solely for matching and discarded immediately afterward; no recording is stored.</li>
+      </ul>
+      <h3>3. Optional System Permissions (Requested Only on Demand)</h3>
+      <ul>
+        <li><strong>Microphone (Optional)</strong>: Used solely for temporary audio capture during Music Recognition.</li>
+        <li><strong>Camera (Optional)</strong>: Used solely to scan QR codes for desktop/web login authorization; no photos or videos are saved.</li>
+        <li><strong>Photos (Optional)</strong>: Uses Apple's system PhotosPicker to read only the single image you pick as a custom background without requesting full photo library access.</li>
+        <li><strong>Local Files (Optional)</strong>: Accesses only the audio or .lrc files you explicitly pick to import.</li>
+        <li><strong>Notifications (Optional)</strong>: Used only when connected to a server and enabled by you.</li>
       </ul>
     </section>
 
     <section>
-      <h2>English Summary</h2>
-      <p><strong>Neko Music (for iOS / iPadOS / watchOS)</strong> is a closed-source native music player developed by <strong>Chiho</strong> supporting both offline local playback and user-configured self-hosted music servers (BYOS).</p>
+      <h2>3. Use and Protection of Information</h2>
       <ul>
-        <li><strong>Zero Tracking</strong>: No third-party ads, analytics, or IDFA tracking SDKs. We never sell or share personal data.</li>
-        <li><strong>On-Device Storage</strong>: Tokens stay encrypted in iOS Keychain; preferences, local audio, and caches remain in private sandbox storage.</li>
-        <li><strong>Server Communication</strong>: When connected to a server URL you enter, only data needed for app functionality is transmitted (account identifiers, playlists/comments, and temporary ~20s audio clips for Music Recognition that are discarded immediately and never linked to your identity).</li>
-        <li><strong>Contact &amp; Rights</strong>: Clear local data anytime via Sign Out, Storage Management, or uninstalling the app. For privacy or data deletion requests, contact <a href="mailto:i@kiho.cc">i@kiho.cc</a>.</li>
+        <li>Information is used exclusively to provide, maintain, and improve music playback and synchronization services.</li>
+        <li>We never sell, rent, or share your personal information with third parties — zero ad SDKs, zero analytics SDKs, zero IDFA tracking.</li>
+        <li>Security is enforced via iOS Keychain encryption, HTTPS transport security (ATS), and private sandbox isolation.</li>
+        <li>Data storage, access logs, and privacy practices on any self-hosted server you connect to are managed by that server's administrator.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Your Rights</h2>
+      <ul>
+        <li>View account details, manage blocked users, and manage local tracks anytime within the app.</li>
+        <li>Sign out, clear caches in Settings → Storage Management, remove local tracks, or uninstall the app to erase all on-device data; contact us to delete a demo server account and related data.</li>
+        <li>Report objectionable comments (hidden locally immediately) or block any user anytime in comments.</li>
+        <li>Contact Fantasy Network「梦幻网络」 at <a href="mailto:support@nekocore.cn">support@nekocore.cn</a> to exercise your rights of access, correction, deletion, or inquiry.</li>
+      </ul>
+    </section>
+
+    <!-- 日本語 -->
+    <div id="ja" class="lang-heading">日本語</div>
+
+    <section>
+      <h2>一、総則</h2>
+      <p>本プライバシーポリシーは、<strong>Fantasy Network「梦幻网络」</strong> が開発するクローズドソースのネイティブ Apple クライアント <strong>Neko Music（iOS / iPadOS / watchOS 版）</strong> に適用されます。</p>
+      <p>本アプリは、ローカルでのオフライン再生と自前音楽サーバー（BYOS）への接続の両方に対応するデュアル機能音楽プレイヤーです。楽曲カタログを内蔵せず、アプリ内課金もなく、サードパーティ製の広告・解析・トラッキング SDK は一切組み込んでいません。</p>
+    </section>
+
+    <section>
+      <h2>二、収集および処理する情報</h2>
+      <h3>1. 端末内のみに保存されるデータ（開発者へ送信されません）</h3>
+      <ul>
+        <li><strong>ログイン認証情報（トークン）</strong>：iOS の Keychain に暗号化して保存され、ログアウトまたはサーバー設定の削除時に直ちに削除されます。</li>
+        <li><strong>再生および表示設定</strong>：サーバー URL、テーマスタイル、歌詞レイアウト、再生キュー、再生履歴、ローカルお気に入り、ブロック済みユーザー一覧は端末内およびプライベート App Group（ホーム画面ウィジェットとの再生状態同期専用）に保存されます。</li>
+        <li><strong>ローカル音楽およびプライベートキャッシュ</strong>：ユーザーがインポートした音声ファイルや .lrc 歌詞、カスタム背景画像、ジャケットキャッシュ、オフライン音声キャッシュはアプリのプライベートサンドボックス内に保存され、「設定 → ストレージ管理」からいつでも一括削除できます。</li>
+      </ul>
+      <h3>2. オンラインサーバー接続時に送信される必要最小限のデータ</h3>
+      <p>ローカルモードではコンテンツ関連の通信を一切行いません。自前サーバー（またはデモサーバー）に接続した場合に限り、該当機能の提供に必要な以下のデータのみを入力先サーバーへ送信します。クロスアプリ追跡や広告目的には一切使用しません：</p>
+      <ul>
+        <li><strong>アカウント情報および識別子</strong>：ユーザー名、メールアドレス、ユーザー ID（認証、プロフィール表示、プレイリスト・お気に入り同期のため）。</li>
+        <li><strong>ユーザーコンテンツ</strong>：ユーザーが作成・編集したプレイリストおよび投稿したコメント内容。</li>
+        <li><strong>音声データ（楽曲認識）</strong>：「楽曲認識」を実行した際のみ、最大約 20 秒の周囲音声を一時的に録音して照合に利用し、照合完了後に直ちに破棄します。録音ファイルは保存されません。</li>
+      </ul>
+      <h3>3. システム権限について（すべて必要時のみ要求）</h3>
+      <ul>
+        <li><strong>マイク（任意）</strong>：「楽曲認識」の一時的な録音照合にのみ使用します。</li>
+        <li><strong>カメラ（任意）</strong>：PC / Web 版ログイン承認用の QR コード読み取りにのみ使用し、写真や動画は保存しません。</li>
+        <li><strong>写真ライブラリ（任意）</strong>：システム標準の PhotosPicker を使用し、背景用に選択した 1 枚の画像のみを読み込みます（ライブラリ全体へのアクセス権限は要求しません）。</li>
+        <li><strong>ローカルファイル（任意）</strong>：ユーザーが明示的に選択した音声または .lrc ファイルのインポート時にのみアクセスします。</li>
+        <li><strong>通知（任意）</strong>：サーバー接続中にユーザーが有効にした場合のみ通知受信に使用します。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>三、情報の利用と保護</h2>
+      <ul>
+        <li>情報は音楽再生および同期サービスの提供・維持・改善のみに使用します。</li>
+        <li>個人情報を第三者へ販売、貸与、または共有することは一切ありません（広告 SDK・解析 SDK・IDFA トラッキングはすべてゼロ）。</li>
+        <li>iOS Keychain による暗号化、HTTPS 通信（ATS）、およびプライベートサンドボックス分離によりデータ安全性を保護します。</li>
+        <li>接続先の自前サーバーにおけるデータ保存、アクセスログおよびプライバシー管理は、当該サーバーの管理者によって管理されます。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>四、ユーザーの権利</h2>
+      <ul>
+        <li>アプリ内からいつでもアカウント情報、ブロック済みユーザー一覧、ローカル曲庫を確認・管理できます。</li>
+        <li>ログアウト、「設定 → ストレージ管理」でのキャッシュ削除、ローカル音声の削除、またはアンインストールにより端末内データを完全に消去できます。デモサーバー上のアカウントや関連データの削除をご希望の場合はお問い合わせください。</li>
+        <li>コメント欄からいつでも不適切なコンテンツを通報（直ちにローカル非表示）または任意のユーザーをブロックできます。</li>
+        <li>お問い合わせは <a href="mailto:support@nekocore.cn">support@nekocore.cn</a>（Fantasy Network「梦幻网络」）までご連絡ください。</li>
       </ul>
     </section>
 
     <footer>
-      <p>© 2026 Neko歌姬计划 (Neko Music for iOS) · 开发者：千夏 (Chiho) · <a href="mailto:i@kiho.cc">i@kiho.cc</a></p>
+      <p>© 2026 Fantasy Network「梦幻网络」 · Neko歌姬计划 (Neko Music for iOS) · <a href="mailto:support@nekocore.cn">support@nekocore.cn</a></p>
     </footer>
   </div>
 </body>

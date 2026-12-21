@@ -2,8 +2,8 @@
 
 **更新日期 / Last Updated**：2026-12-19  
 **应用名称 / App Name**：Neko音乐 (NekoMusic for iOS)  
-**开发者 / Developer**：千夏 (Chiho)  
-**联系邮箱 / Contact Email**：[i@kiho.cc](mailto:i@kiho.cc)
+**开发者 / Developer**：Fantasy Network「梦幻网络」  
+**联系邮箱 / Contact Email**：[support@nekocore.cn](mailto:support@nekocore.cn)
 
 ---
 
@@ -38,7 +38,7 @@
 - 本协议亦补充适用 Apple 标准许可应用程序最终用户许可协议（Apple Standard EULA）的相关条款。
 
 ### 6. 协议更新与联系方式
-开发者可能会根据功能调整或法律法规变化适时更新本协议。如你对本协议有任何疑问或违规内容申诉，请联系 **[i@kiho.cc](mailto:i@kiho.cc)**。
+开发者可能会根据功能调整或法律法规变化适时更新本协议。如你对本协议有任何疑问或违规内容申诉，请联系 **[support@nekocore.cn](mailto:support@nekocore.cn)**。
 
 ---
 
@@ -63,4 +63,4 @@ When using interactive features such as comments on a connected server, you must
 
 ### 5. Disclaimer & Contact
 - This app is provided "AS IS" without warranty of any kind, and supplements Apple's Standard EULA.
-- For questions, support, or abuse reports, please contact **[i@kiho.cc](mailto:i@kiho.cc)**.
+- For questions, support, or abuse reports, please contact **[support@nekocore.cn](mailto:support@nekocore.cn)**.
