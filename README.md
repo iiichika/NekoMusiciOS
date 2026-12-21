@@ -28,8 +28,8 @@ A native SwiftUI music player for iOS designed with a **Local-First** and **BYOS
 
 ## 开发者与反馈 / Developer & Contact
 
-- **开发者 / Developer**：Fantasy Network「梦幻网络」
-- **反馈与隐私联系邮箱 / Support & Privacy Email**：[support@nekocore.cn](mailto:support@nekocore.cn)
+- **开发者 / Developer**：千夏 (Chiho)
+- **反馈与隐私联系邮箱 / Support & Privacy Email**：[i@kiho.cc](mailto:i@kiho.cc)
 
 ---
 

@@ -1,8 +1,8 @@
 # 隐私政策 / Privacy Policy / プライバシーポリシー
 
 **应用名称 / App Name / アプリ名**：Neko歌姬计划 (Neko Music for iOS / iPadOS / watchOS)  
-**开发者 / Developer / 開発者**：Fantasy Network「梦幻网络」  
-**联系邮箱 / Contact Email / お問い合わせ**：[support@nekocore.cn](mailto:support@nekocore.cn)  
+**开发者 / Developer / 開発者**：千夏 (Chiho)  
+**联系邮箱 / Contact Email / お問い合わせ**：[i@kiho.cc](mailto:i@kiho.cc)  
 **更新日期 / Last Updated / 最終更新日**：2026-12-21
 
 - [简体中文](#简体中文)
@@ -14,7 +14,7 @@
 ## 简体中文
 
 ### 一、总则
-本隐私政策适用于由 **Fantasy Network「梦幻网络」** 开发的闭源原生 Apple 客户端 **Neko歌姬计划（Neko Music for iOS / iPadOS / watchOS）**。  
+本隐私政策适用于由 **千夏 (Chiho)** 开发的闭源原生 Apple 客户端 **Neko歌姬计划（Neko Music for iOS / iPadOS / watchOS）**。  
 本应用是一款支持纯本地离线播放与自建音乐服务器（BYOS）的双功能音乐播放器，本身不内置任何曲库，无应用内购买，也不接入任何第三方广告、行为统计或追踪 SDK。
 
 ### 二、我们收集与处理的信息
@@ -47,14 +47,14 @@
 - **查看与管理**：可随时在应用内查看账号资料、管理屏蔽用户列表与本地曲库。
 - **清除与删除**：可随时退出登录、在「设置 → 空间管理」清空缓存、移除本地音频或直接卸载本应用清除全部本机数据；如需删除在演示服务器上的账号及相关数据，可联系我们处理。
 - **举报与屏蔽**：在评论区可随时举报违规内容（立即本地隐藏）或屏蔽任意用户。
-- **联系我们**：可通过 **[support@nekocore.cn](mailto:support@nekocore.cn)** 联系 Fantasy Network「梦幻网络」行使查询、更正、删除或投诉权利，我们将在合理期限内回复。
+- **联系我们**：可通过 **[i@kiho.cc](mailto:i@kiho.cc)** 联系 千夏 (Chiho)行使查询、更正、删除或投诉权利，我们将在合理期限内回复。
 
 ---
 
 ## English
 
 ### 1. General
-This Privacy Policy applies to **Neko Music (for iOS / iPadOS / watchOS)**, a closed-source native Apple client developed by **Fantasy Network「梦幻网络」**.  
+This Privacy Policy applies to **Neko Music (for iOS / iPadOS / watchOS)**, a closed-source native Apple client developed by **千夏 (Chiho)**.  
 Neko Music is a dual-mode music player supporting both offline local playback and user-configured self-hosted music servers (BYOS). The app does not bundle any music catalog, contains no in-app purchases, and integrates zero third-party advertising, analytics, or tracking SDKs.
 
 ### 2. Information We Collect and Process
@@ -87,14 +87,14 @@ In Local Mode, the app makes no content-related network requests. When you conne
 - **Access & Management**: View your account details, manage blocked users, and manage local tracks anytime within the app.
 - **Clearing & Deletion**: Sign out, clear caches in **Settings → Storage Management**, remove local tracks, or uninstall the app to erase all on-device data. To request deletion of a demo server account and related data, please contact us.
 - **Reporting & Blocking**: Report objectionable comments (hidden locally immediately) or block any user anytime in the comments section.
-- **Contact Us**: Contact **Fantasy Network「梦幻网络」** at **[support@nekocore.cn](mailto:support@nekocore.cn)** to exercise your rights of access, correction, deletion, or inquiry. We will respond within a reasonable timeframe.
+- **Contact Us**: Contact **千夏 (Chiho)** at **[i@kiho.cc](mailto:i@kiho.cc)** to exercise your rights of access, correction, deletion, or inquiry. We will respond within a reasonable timeframe.
 
 ---
 
 ## 日本語
 
 ### 一、総則
-本プライバシーポリシーは、**Fantasy Network「梦幻网络」** が開発するクローズドソースのネイティブ Apple クライアント **Neko Music（iOS / iPadOS / watchOS 版）** に適用されます。  
+本プライバシーポリシーは、**千夏 (Chiho)** が開発するクローズドソースのネイティブ Apple クライアント **Neko Music（iOS / iPadOS / watchOS 版）** に適用されます。  
 本アプリは、ローカルでのオフライン再生と、ユーザーが独自に構築した音楽サーバー（BYOS）への接続の両方に対応するデュアル機能音楽プレイヤーです。楽曲カタログを内蔵せず、アプリ内課金もなく、サードパーティ製の広告・解析・トラッキング SDK は一切組み込んでいません。
 
 ### 二、収集および処理する情報
@@ -127,4 +127,4 @@ In Local Mode, the app makes no content-related network requests. When you conne
 - **閲覧と管理**：アプリ内からいつでもアカウント情報、ブロック済みユーザー一覧、ローカル曲庫を確認・管理できます。
 - **消去と削除**：ログアウト、「設定 → ストレージ管理」でのキャッシュ削除、ローカル音声の削除、またはアプリのアンインストールにより端末内データを完全に消去できます。デモサーバー上のアカウントや関連データの削除をご希望の場合はお問い合わせください。
 - **通報とブロック**：コメント欄からいつでも不適切なコンテンツを通報（直ちにローカル非表示）または任意のユーザーをブロックできます。
-- **お問い合わせ**：情報の照会、訂正、削除、その他のお問い合わせは **[support@nekocore.cn](mailto:support@nekocore.cn)**（Fantasy Network「梦幻网络」）までご連絡ください。合理的な期間内に対応いたします。
+- **お問い合わせ**：情報の照会、訂正、削除、その他のお問い合わせは **[i@kiho.cc](mailto:i@kiho.cc)**（千夏 (Chiho)）までご連絡ください。合理的な期間内に対応いたします。

@@ -1,8 +1,8 @@
 # 最终用户许可协议与社区规范 / EULA & Terms of Use / エンドユーザー使用許諾契約
 
 **应用名称 / App Name / アプリ名**：Neko歌姬计划 (Neko Music for iOS / iPadOS / watchOS)  
-**开发者 / Developer / 開発者**：Fantasy Network「梦幻网络」  
-**联系邮箱 / Contact Email / お問い合わせ**：[support@nekocore.cn](mailto:support@nekocore.cn)  
+**开发者 / Developer / 開発者**：千夏 (Chiho)  
+**联系邮箱 / Contact Email / お問い合わせ**：[i@kiho.cc](mailto:i@kiho.cc)  
 **更新日期 / Last Updated / 最終更新日**：2026-12-21
 
 - [简体中文](#简体中文)
@@ -16,7 +16,7 @@
 请在使用 **Neko歌姬计划（Neko Music for iOS / iPadOS / watchOS）** 前仔细阅读本最终用户许可协议（EULA）与社区内容规范。点击同意、安装或继续使用本应用，即表示你接受本协议全部条款。
 
 ### 一、许可范围与服务定位
-1. 本应用是由 **Fantasy Network「梦幻网络」** 独立开发的闭源原生 Apple 客户端，支持本地离线音频播放及连接用户自行部署的兼容自建音乐服务器（BYOS）。
+1. 本应用是由 **千夏 (Chiho)** 独立开发的闭源原生 Apple 客户端，支持本地离线音频播放及连接用户自行部署的兼容自建音乐服务器（BYOS）。
 2. 开发者授予你一项个人的、不可转让、非独占、可撤销的许可，仅限你在合法拥有的 Apple 设备上出于非商业个人用途安装和使用本应用。
 3. 本应用本身**不内置、不提供、不分发任何受版权保护的音频曲库**，亦不包含应用内购买或会员充值服务。
 
@@ -43,7 +43,7 @@
 - 本协议补充适用 Apple 标准许可应用程序最终用户许可协议（Apple Standard EULA）。
 
 ### 六、联系方式与申诉
-如你对本协议有任何疑问、发现违规内容或需提交申诉，请发送邮件至 **[support@nekocore.cn](mailto:support@nekocore.cn)**。
+如你对本协议有任何疑问、发现违规内容或需提交申诉，请发送邮件至 **[i@kiho.cc](mailto:i@kiho.cc)**。
 
 ---
 
@@ -52,7 +52,7 @@
 Please read this End User License Agreement (EULA) and Community Guidelines carefully before using **Neko Music (for iOS / iPadOS / watchOS)**. By accepting, installing, or using the app, you agree to all terms below.
 
 ### 1. Scope of License
-1. Neko Music is a closed-source native Apple client developed by **Fantasy Network「梦幻网络」**, supporting both offline local audio playback and user-configured self-hosted music servers (BYOS).
+1. Neko Music is a closed-source native Apple client developed by **千夏 (Chiho)**, supporting both offline local audio playback and user-configured self-hosted music servers (BYOS).
 2. The developer grants you a personal, non-transferable, non-exclusive, revocable license to install and use the app on Apple-branded devices you own or control for personal, non-commercial use.
 3. The app does **not** bundle, host, or distribute any copyrighted music catalog and does **not** include in-app purchases or paid memberships.
 
@@ -72,7 +72,7 @@ When using interactive features such as comments on a connected server, you must
 - This app is provided "AS IS" without warranty of any kind, and supplements Apple's Standard Licensed Application End User License Agreement.
 
 ### 6. Contact & Abuse Reports
-For questions, appeals, or abuse reports, contact **Fantasy Network「梦幻网络」** at **[support@nekocore.cn](mailto:support@nekocore.cn)**.
+For questions, appeals, or abuse reports, contact **千夏 (Chiho)** at **[i@kiho.cc](mailto:i@kiho.cc)**.
 
 ---
 
@@ -81,7 +81,7 @@ For questions, appeals, or abuse reports, contact **Fantasy Network「梦幻网�
 **Neko Music（iOS / iPadOS / watchOS 版）** をご利用いただく前に、本エンドユーザー使用許諾契約（EULA）およびコミュニティガイドラインをよくお読みください。同意・インストールまたは利用を継続することにより、本規約のすべての条項に同意したものとみなされます。
 
 ### 一、使用許諾の範囲およびサービスの位置づけ
-1. 本アプリは、**Fantasy Network「梦幻网络」** が独自に開発したクローズドソースのネイティブ Apple クライアントであり、ローカルでのオフライン再生およびユーザーが独自に構築した音楽サーバー（BYOS）への接続に対応します。
+1. 本アプリは、**千夏 (Chiho)** が独自に開発したクローズドソースのネイティブ Apple クライアントであり、ローカルでのオフライン再生およびユーザーが独自に構築した音楽サーバー（BYOS）への接続に対応します。
 2. 開発者は、あなたが所有または管理する Apple デバイス上で非商用の個人利用に限り本アプリをインストールおよび使用するための、個人的・譲渡不可・非独占的かつ取消可能なライセンスを許諾します。
 3. 本アプリ自体は著作権で保護された楽曲カタログを内蔵・配信せず、アプリ内課金や有料会員購入機能も含みません。
 
@@ -101,4 +101,4 @@ For questions, appeals, or abuse reports, contact **Fantasy Network「梦幻网�
 - 本アプリは「現状有姿（AS IS）」で提供され、Apple 標準使用許諾契約（Apple Standard EULA）を補完するものとして適用されます。
 
 ### 六、お問い合わせ・違反報告
-本規約に関するお問い合わせ、異議申し立て、または違反コンテンツの報告は **[support@nekocore.cn](mailto:support@nekocore.cn)**（Fantasy Network「梦幻网络」）までご連絡ください。
+本規約に関するお問い合わせ、異議申し立て、または違反コンテンツの報告は **[i@kiho.cc](mailto:i@kiho.cc)**（千夏 (Chiho)）までご連絡ください。
