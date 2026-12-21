@@ -1,4 +1,4 @@
-# Neko音乐 (NekoMusic for iOS)
+# Neko歌姬计划 (NekoMusic for iOS)
 
 一款为 iOS 打造的纯原生 SwiftUI 音乐播放器，采用**本地优先（Local-First）**与**自建服务器（BYOS, Bring Your Own Server）**双模式设计。
 
@@ -33,4 +33,4 @@ A native SwiftUI music player for iOS designed with a **Local-First** and **BYOS
 
 ---
 
-> 本仓库用于发布 Neko音乐（iOS）的应用说明、技术支持信息、隐私政策与最终用户许可协议（EULA）。本应用不内置、不提供任何受版权保护的第三方曲库内容。
+> 本仓库用于发布 Neko歌姬计划（iOS）的应用说明、技术支持信息、隐私政策与最终用户许可协议（EULA）。本应用不内置、不提供任何受版权保护的第三方曲库内容。
