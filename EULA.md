@@ -1,6 +1,6 @@
 # 最终用户许可协议与社区规范 / EULA & Terms of Use / エンドユーザー使用許諾契約
 
-**应用名称 / App Name / アプリ名**：Neko歌姬计划 (Neko Music for iOS / iPadOS / watchOS)  
+**应用名称 / App Name / アプリ名**：Neko歌姬计划 (Neko Project for iOS / iPadOS / watchOS)  
 **开发者 / Developer / 開発者**：千夏 (Chiho)  
 **联系邮箱 / Contact Email / お問い合わせ**：[i@kiho.cc](mailto:i@kiho.cc)  
 **更新日期 / Last Updated / 最終更新日**：2026-12-21
@@ -13,7 +13,7 @@
 
 ## 简体中文
 
-请在使用 **Neko歌姬计划（Neko Music for iOS / iPadOS / watchOS）** 前仔细阅读本最终用户许可协议（EULA）与社区内容规范。点击同意、安装或继续使用本应用，即表示你接受本协议全部条款。
+请在使用 **Neko歌姬计划（Neko Project for iOS / iPadOS / watchOS）** 前仔细阅读本最终用户许可协议（EULA）与社区内容规范。点击同意、安装或继续使用本应用，即表示你接受本协议全部条款。
 
 ### 一、许可范围与服务定位
 1. 本应用是由 **千夏 (Chiho)** 独立开发的闭源原生 Apple 客户端，支持本地离线音频播放及连接用户自行部署的兼容自建音乐服务器（BYOS）。
@@ -49,10 +49,10 @@
 
 ## English
 
-Please read this End User License Agreement (EULA) and Community Guidelines carefully before using **Neko Music (for iOS / iPadOS / watchOS)**. By accepting, installing, or using the app, you agree to all terms below.
+Please read this End User License Agreement (EULA) and Community Guidelines carefully before using **Neko Project (for iOS / iPadOS / watchOS)**. By accepting, installing, or using the app, you agree to all terms below.
 
 ### 1. Scope of License
-1. Neko Music is a closed-source native Apple client developed by **千夏 (Chiho)**, supporting both offline local audio playback and user-configured self-hosted music servers (BYOS).
+1. Neko Project is a closed-source native Apple client developed by **千夏 (Chiho)**, supporting both offline local audio playback and user-configured self-hosted music servers (BYOS).
 2. The developer grants you a personal, non-transferable, non-exclusive, revocable license to install and use the app on Apple-branded devices you own or control for personal, non-commercial use.
 3. The app does **not** bundle, host, or distribute any copyrighted music catalog and does **not** include in-app purchases or paid memberships.
 
@@ -78,7 +78,7 @@ For questions, appeals, or abuse reports, contact **千夏 (Chiho)** at **[i@kih
 
 ## 日本語
 
-**Neko Music（iOS / iPadOS / watchOS 版）** をご利用いただく前に、本エンドユーザー使用許諾契約（EULA）およびコミュニティガイドラインをよくお読みください。同意・インストールまたは利用を継続することにより、本規約のすべての条項に同意したものとみなされます。
+**Nekoプロ（iOS / iPadOS / watchOS 版）** をご利用いただく前に、本エンドユーザー使用許諾契約（EULA）およびコミュニティガイドラインをよくお読みください。同意・インストールまたは利用を継続することにより、本規約のすべての条項に同意したものとみなされます。
 
 ### 一、使用許諾の範囲およびサービスの位置づけ
 1. 本アプリは、**千夏 (Chiho)** が独自に開発したクローズドソースのネイティブ Apple クライアントであり、ローカルでのオフライン再生およびユーザーが独自に構築した音楽サーバー（BYOS）への接続に対応します。

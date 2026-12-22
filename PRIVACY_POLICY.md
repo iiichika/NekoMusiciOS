@@ -1,6 +1,6 @@
 # 隐私政策 / Privacy Policy / プライバシーポリシー
 
-**应用名称 / App Name / アプリ名**：Neko歌姬计划 (Neko Music for iOS / iPadOS / watchOS)  
+**应用名称 / App Name / アプリ名**：Neko歌姬计划 (Neko Project for iOS / iPadOS / watchOS)  
 **开发者 / Developer / 開発者**：千夏 (Chiho)  
 **联系邮箱 / Contact Email / お問い合わせ**：[i@kiho.cc](mailto:i@kiho.cc)  
 **更新日期 / Last Updated / 最終更新日**：2026-12-21
@@ -14,7 +14,7 @@
 ## 简体中文
 
 ### 一、总则
-本隐私政策适用于由 **千夏 (Chiho)** 开发的闭源原生 Apple 客户端 **Neko歌姬计划（Neko Music for iOS / iPadOS / watchOS）**。  
+本隐私政策适用于由 **千夏 (Chiho)** 开发的闭源原生 Apple 客户端 **Neko歌姬计划（Neko Project for iOS / iPadOS / watchOS）**。  
 本应用是一款支持纯本地离线播放与自建音乐服务器（BYOS）的双功能音乐播放器，本身不内置任何曲库，无应用内购买，也不接入任何第三方广告、行为统计或追踪 SDK。
 
 ### 二、我们收集与处理的信息
@@ -54,8 +54,8 @@
 ## English
 
 ### 1. General
-This Privacy Policy applies to **Neko Music (for iOS / iPadOS / watchOS)**, a closed-source native Apple client developed by **千夏 (Chiho)**.  
-Neko Music is a dual-mode music player supporting both offline local playback and user-configured self-hosted music servers (BYOS). The app does not bundle any music catalog, contains no in-app purchases, and integrates zero third-party advertising, analytics, or tracking SDKs.
+This Privacy Policy applies to **Neko Project (for iOS / iPadOS / watchOS)**, a closed-source native Apple client developed by **千夏 (Chiho)**.  
+Neko Project is a dual-mode music player supporting both offline local playback and user-configured self-hosted music servers (BYOS). The app does not bundle any music catalog, contains no in-app purchases, and integrates zero third-party advertising, analytics, or tracking SDKs.
 
 ### 2. Information We Collect and Process
 
@@ -94,7 +94,7 @@ In Local Mode, the app makes no content-related network requests. When you conne
 ## 日本語
 
 ### 一、総則
-本プライバシーポリシーは、**千夏 (Chiho)** が開発するクローズドソースのネイティブ Apple クライアント **Neko Music（iOS / iPadOS / watchOS 版）** に適用されます。  
+本プライバシーポリシーは、**千夏 (Chiho)** が開発するクローズドソースのネイティブ Apple クライアント **Nekoプロ（iOS / iPadOS / watchOS 版）** に適用されます。  
 本アプリは、ローカルでのオフライン再生と、ユーザーが独自に構築した音楽サーバー（BYOS）への接続の両方に対応するデュアル機能音楽プレイヤーです。楽曲カタログを内蔵せず、アプリ内課金もなく、サードパーティ製の広告・解析・トラッキング SDK は一切組み込んでいません。
 
 ### 二、収集および処理する情報
